@@ -1,0 +1,63 @@
+.hero {
+    background-color: #1E1620FF;
+}
+
+.section__list {
+    display: flex;
+    align-items: center;
+    gap: 204px;
+    justify-content: center;
+}
+
+.section__title {
+    color: #FFFFFF;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.section__desc {
+    color: #FFFFFF;
+    font-weight: 300;
+    font-size: 16px;
+}
+
+.section__item {
+    width: 461px;
+}
+
+.section__btns {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.section__exp {
+    padding: 11px 28px;
+    background: linear-gradient(90deg, #882898 0%, #901FA3 100%);
+    border-radius: 10px;
+    border: 0;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.section__create {
+    padding: 11px 31px;
+    border-radius: 10px;
+    border: 1px solid #FFFFFF;
+    background-color: transparent;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.section__box {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.section__bg {
+    filter: drop-shadow(0 0 20px #7B138C);
+    backdrop-filter: blur(20px);
+}
